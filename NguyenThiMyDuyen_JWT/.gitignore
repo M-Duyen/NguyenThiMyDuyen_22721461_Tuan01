@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+jwt-keystore.p12
+private.pem
+jwt-keystore.jks
+
